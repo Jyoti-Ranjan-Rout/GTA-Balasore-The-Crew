@@ -19,7 +19,9 @@ An open-world 3D game inspired by Balasore, Odisha. Explore a virtual version of
 
 ---
 <div align="center">
-## 🎮 About the Game
+  
+# 🎮 About the Game
+
 </div>
 
 **GTA: BALASORE – THE CREW** is a GTA-inspired open-world game project that brings the streets and surroundings of Balasore, Odisha into a playable 3D environment.
